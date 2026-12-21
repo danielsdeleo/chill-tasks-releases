@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>chill tasks for Mac</title>
+    <link>https://github.com/danielsdeleo/chill-tasks-releases/releases</link>
+    <sparkle:bundleIdentifier>com.orcafacts.chilltasks</sparkle:bundleIdentifier>
+    <item>
+      <title>1.0.0</title>
+      <pubDate>Mon, 21 Dec 2026 01:59:58 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/danielsdeleo/chill-tasks-releases/releases/download/v1.0.0/chill-tasks-1.0.0.zip" type="application/octet-stream" length="7253065" sparkle:edSignature="KEGCW88Qd+fpm1MgT+FTgZddIhO6nZfRx0t4pKDSlpfnoD987Kv93gDWF7h2aA2VAyOslL6M9iPvq+ctnuxZDg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: bK/a7PGbIwo7R08WNftqBzbt91YhHmwlWP/48jpsXrz44eF8UTwXy8eJGGr4Xv0RSDfqnYCK/HoY+FGicgXUDw==
+length: 1195
+-->
