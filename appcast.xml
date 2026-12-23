@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/danielsdeleo/chill-tasks-releases/releases</link>
     <sparkle:bundleIdentifier>com.orcafacts.chilltasks</sparkle:bundleIdentifier>
     <item>
-      <title>1.0.0</title>
-      <pubDate>Mon, 21 Dec 2026 01:59:58 GMT</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>1.0.1</title>
+      <pubDate>Wed, 23 Dec 2026 01:48:50 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/danielsdeleo/chill-tasks-releases/releases/download/v1.0.0/chill-tasks-1.0.0.zip" type="application/octet-stream" length="7253065" sparkle:edSignature="KEGCW88Qd+fpm1MgT+FTgZddIhO6nZfRx0t4pKDSlpfnoD987Kv93gDWF7h2aA2VAyOslL6M9iPvq+ctnuxZDg=="></enclosure>
+      <enclosure url="https://github.com/danielsdeleo/chill-tasks-releases/releases/download/v1.0.1/chill-tasks-1.0.1.zip" type="application/octet-stream" length="7259047" sparkle:edSignature="YstAe7JujUh0t433jiwapEFVdq4DsizXb4wj14iXgiiVJWShVtWUHSVeOCFrJR3tLytr7BmGQNeYJN58n/NZCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bK/a7PGbIwo7R08WNftqBzbt91YhHmwlWP/48jpsXrz44eF8UTwXy8eJGGr4Xv0RSDfqnYCK/HoY+FGicgXUDw==
+edSignature: cRV/DcfWgRK35IFXxt8ePsIJmxqXfwBtIGPyke9xPROq+IGkdu2XCc4Xgy01N4swEpmgoSZuk8CjJLJSYx5hDw==
 length: 1195
 -->
